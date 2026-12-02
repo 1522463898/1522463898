@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="XZ·OS — 小周的个人主页" width="100%" />
+  <img src="./assets/profile-banner.svg" alt="XZ·OS — 小周的个人主页" width="100%" />
 </div>
 
 ### 你好，我是小周 👋
@@ -9,12 +9,6 @@
 - 🔭 目前在打磨：[XZ·OS 个人主页](https://1522463898.github.io/xz-os/)、[MC 建筑工具箱](https://buildtool.xiaozhouweb.com/) 与 [MC建筑文件分享](https://tool.xiaozhouweb.com/)
 - 🌱 正在学习：全栈工程化、AI 与自动化
 - 📫 联系我：**1522463898@qq.com**
-
-## 🛠 Tech Stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,mysql,git,github,linux&perline=8" alt="HTML5, CSS3, JavaScript, Python, MySQL, Git, GitHub, Linux" />
-</div>
 
 ## 🤝 Connect
 
