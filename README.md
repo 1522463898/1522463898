@@ -20,9 +20,5 @@
 </div>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=1522463898&label=Profile%20views&color=3498db&style=flat" alt="Profile views" />
-</div>
-
-<div align="center">
   <sub>热爱 · 创新 · 热爱游戏 · 热爱 MC · 热爱探索</sub>
 </div>
