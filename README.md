@@ -6,7 +6,7 @@
 
 一名热爱 **MC** 与 **Vibe Coding** 的全栈开发者。
 
-- 🔭 目前在打磨：[XZ·OS 个人主页](https://1522463898.github.io/xz-os/)、[MC 建筑工具箱](https://buildtool.xiaozhouweb.com/) 与 [在线工具](https://tool.xiaozhouweb.com/)
+- 🔭 目前在打磨：[XZ·OS 个人主页](https://1522463898.github.io/xz-os/)、[MC 建筑工具箱](https://buildtool.xiaozhouweb.com/) 与 [MC建筑文件分享](https://tool.xiaozhouweb.com/)
 - 🌱 正在学习：全栈工程化、AI 与自动化
 - 📫 联系我：**1522463898@qq.com**
 
